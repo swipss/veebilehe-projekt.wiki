@@ -31,7 +31,11 @@ Tiimi Turistid rühmaliikmed on:
 
 ### Milline on tiimisisene tööjaotus?
 
-Töö jaotasime omavahel nii, et Sten teeb avalehe, Aleksandra majutuskohtade alamlehe ja Marion galerii alamlehe. JavaScripti tegi Sten ja githubi Wiki tegi Marion.
+Me jagasime töö omavahel järgmiselt:
+
+- **Sten:** Avaleht, JavaScript;
+- **Aleksandra:** Alamleht - Majutuskohad.
+- **Marion:** Alamleht - galerii, GitHub'i Wiki.
 
 
 
