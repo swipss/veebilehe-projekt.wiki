@@ -1,4 +1,4 @@
-# Tiim Turistid
+# Tiim Turistid (DMAt4)
 ### Mida veebileht tutvustab või mis on selle lehe eesmärk?
 
 Meie veebileht tutvustab Vilsandi rahvusparki. 
@@ -15,7 +15,7 @@ Täpsemalt oleme teinud jaotuse järgmiselt:
 
 **Alamleht - majutuskohad:**
 
-- erinevad majutuskohad rahvuspargi läheduses
+- erinevad majutuskohad rahvuspargis
 
 **Alamleht - galerii:**
 
