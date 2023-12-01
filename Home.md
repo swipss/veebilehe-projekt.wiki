@@ -34,7 +34,7 @@ Tiimi Turistid rühmaliikmed on:
 Me jagasime töö omavahel järgmiselt:
 
 - **Sten:** Avaleht, JavaScript;
-- **Aleksandra:** Alamleht - Majutuskohad.
+- **Aleksandra:** Alamleht - majutuskohad.
 - **Marion:** Alamleht - galerii, GitHub'i Wiki.
 
 
